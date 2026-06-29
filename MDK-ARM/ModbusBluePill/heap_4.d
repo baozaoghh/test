@@ -1,0 +1,13 @@
+modbusbluepill\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+modbusbluepill\heap_4.o: D:\Ruanjian\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+modbusbluepill\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+modbusbluepill\heap_4.o: D:\Ruanjian\keil\ARM\ARMCC\Bin\..\include\stddef.h
+modbusbluepill\heap_4.o: D:\Ruanjian\keil\ARM\ARMCC\Bin\..\include\stdint.h
+modbusbluepill\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+modbusbluepill\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+modbusbluepill\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+modbusbluepill\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+modbusbluepill\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+modbusbluepill\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+modbusbluepill\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+modbusbluepill\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

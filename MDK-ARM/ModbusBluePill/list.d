@@ -1,0 +1,12 @@
+modbusbluepill\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+modbusbluepill\list.o: D:\Ruanjian\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+modbusbluepill\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+modbusbluepill\list.o: D:\Ruanjian\keil\ARM\ARMCC\Bin\..\include\stddef.h
+modbusbluepill\list.o: D:\Ruanjian\keil\ARM\ARMCC\Bin\..\include\stdint.h
+modbusbluepill\list.o: ../Core/Inc/FreeRTOSConfig.h
+modbusbluepill\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+modbusbluepill\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+modbusbluepill\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+modbusbluepill\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+modbusbluepill\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+modbusbluepill\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

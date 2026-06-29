@@ -1,0 +1,15 @@
+modbusbluepill\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+modbusbluepill\queue.o: D:\Ruanjian\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+modbusbluepill\queue.o: D:\Ruanjian\keil\ARM\ARMCC\Bin\..\include\string.h
+modbusbluepill\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+modbusbluepill\queue.o: D:\Ruanjian\keil\ARM\ARMCC\Bin\..\include\stddef.h
+modbusbluepill\queue.o: D:\Ruanjian\keil\ARM\ARMCC\Bin\..\include\stdint.h
+modbusbluepill\queue.o: ../Core/Inc/FreeRTOSConfig.h
+modbusbluepill\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+modbusbluepill\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+modbusbluepill\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+modbusbluepill\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+modbusbluepill\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+modbusbluepill\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+modbusbluepill\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+modbusbluepill\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h

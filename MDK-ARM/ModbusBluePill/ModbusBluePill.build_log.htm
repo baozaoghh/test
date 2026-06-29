@@ -1,0 +1,168 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.24.2.0
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: gg Huan, company, LIC=QF82M-XCR4N-30YNC-7ZQ4V-5WIZ7-TF2RP
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.24.1
+Toolchain Path:  D:\Ruanjian\keil\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.24.1
+Dialog DLL:      DCM.DLL V1.16.0.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.1.0
+Dialog DLL:      TCM.DLL V1.32.0.0
+ 
+<h2>Project:</h2>
+C:\Users\Huan\Desktop\[野火]《FreeRTOS内核实现与应用开发实战指南》系列\stm32f103-freertos-main\rtos\rtos\Examples\ModbusBluepill\MDK-ARM\ModbusBluePill.uvprojx
+Project File Date:  06/29/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\Ruanjian\keil\ARM\ARMCC\Bin'
+Build target 'ModbusBluePill'
+assembling startup_stm32f103xb.s...
+compiling app_param.c...
+compiling main.c...
+../Core/Inc/Modbus.h(284): warning:  #1295-D: Deprecated declaration getTimeOut - give arg types
+  uint16_t getTimeOut(); //!<get communication watch-dog timer value
+../Core/Inc/Modbus.h(285): warning:  #1295-D: Deprecated declaration getTimeOutState - give arg types
+  
+ool getTimeOutState(); //!<get communication watch-dog timer state
+../Core/Src/main.c: 2 warnings, 0 errors
+compiling freertos.c...
+../Core/Inc/Modbus.h(284): warning:  #1295-D: Deprecated declaration getTimeOut - give arg types
+  uint16_t getTimeOut(); //!<get communication watch-dog timer value
+../Core/Inc/Modbus.h(285): warning:  #1295-D: Deprecated declaration getTimeOutState - give arg types
+  
+ool getTimeOutState(); //!<get communication watch-dog timer state
+../Core/Src/freertos.c: 2 warnings, 0 errors
+compiling UARTCallback.c...
+../Core/Inc/Modbus.h(284): warning:  #1295-D: Deprecated declaration getTimeOut - give arg types
+  uint16_t getTimeOut(); //!<get communication watch-dog timer value
+../Core/Inc/Modbus.h(285): warning:  #1295-D: Deprecated declaration getTimeOutState - give arg types
+  
+ool getTimeOutState(); //!<get communication watch-dog timer state
+..\MODBUS-LIB\Src\UARTCallback.c: 2 warnings, 0 errors
+compiling stm32f1xx_hal.c...
+compiling stm32f1xx_hal_timebase_tim.c...
+compiling stm32f1xx_hal_gpio_ex.c...
+compiling app_node.c...
+../Core/Inc/Modbus.h(284): warning:  #1295-D: Deprecated declaration getTimeOut - give arg types
+  uint16_t getTimeOut(); //!<get communication watch-dog timer value
+../Core/Inc/Modbus.h(285): warning:  #1295-D: Deprecated declaration getTimeOutState - give arg types
+  
+ool getTimeOutState(); //!<get communication watch-dog timer state
+..\Core\Src\app_node.c(12): warning:  #550-D: variable "s_last_rx_count"  was set but never used
+  static uint16_t s_last_rx_count = 0;
+..\Core\Src\app_node.c: 3 warnings, 0 errors
+compiling usart.c...
+../Core/Inc/Modbus.h(284): warning:  #1295-D: Deprecated declaration getTimeOut - give arg types
+  uint16_t getTimeOut(); //!<get communication watch-dog timer value
+../Core/Inc/Modbus.h(285): warning:  #1295-D: Deprecated declaration getTimeOutState - give arg types
+  
+ool getTimeOutState(); //!<get communication watch-dog timer state
+../Core/Src/usart.c: 2 warnings, 0 errors
+compiling gpio.c...
+../Core/Inc/Modbus.h(284): warning:  #1295-D: Deprecated declaration getTimeOut - give arg types
+  uint16_t getTimeOut(); //!<get communication watch-dog timer value
+../Core/Inc/Modbus.h(285): warning:  #1295-D: Deprecated declaration getTimeOutState - give arg types
+  
+ool getTimeOutState(); //!<get communication watch-dog timer state
+../Core/Src/gpio.c: 2 warnings, 0 errors
+compiling stm32f1xx_hal_msp.c...
+../Core/Inc/Modbus.h(284): warning:  #1295-D: Deprecated declaration getTimeOut - give arg types
+  uint16_t getTimeOut(); //!<get communication watch-dog timer value
+../Core/Inc/Modbus.h(285): warning:  #1295-D: Deprecated declaration getTimeOutState - give arg types
+  
+ool getTimeOutState(); //!<get communication watch-dog timer state
+../Core/Src/stm32f1xx_hal_msp.c: 2 warnings, 0 errors
+compiling stm32f1xx_it.c...
+../Core/Inc/Modbus.h(284): warning:  #1295-D: Deprecated declaration getTimeOut - give arg types
+  uint16_t getTimeOut(); //!<get communication watch-dog timer value
+../Core/Inc/Modbus.h(285): warning:  #1295-D: Deprecated declaration getTimeOutState - give arg types
+  
+ool getTimeOutState(); //!<get communication watch-dog timer state
+../Core/Src/stm32f1xx_it.c: 2 warnings, 0 errors
+compiling stm32f1xx_hal_tim_ex.c...
+compiling stm32f1xx_hal_rcc.c...
+compiling Modbus.c...
+../Core/Inc/Modbus.h(284): warning:  #1295-D: Deprecated declaration getTimeOut - give arg types
+  uint16_t getTimeOut(); //!<get communication watch-dog timer value
+../Core/Inc/Modbus.h(285): warning:  #1295-D: Deprecated declaration getTimeOutState - give arg types
+  
+ool getTimeOutState(); //!<get communication watch-dog timer state
+..\MODBUS-LIB\Src\Modbus.c(802): warning:  #188-D: enumerated type mixed with another type
+  	  modH->i8lastError = 0;  //灏嗕笂涓�娆＄殑閿欒鐘舵�佹竻闆?
+..\MODBUS-LIB\Src\Modbus.c(886): warning:  #188-D: enumerated type mixed with another type
+  		modH->i8lastError = u8exception;
+..\MODBUS-LIB\Src\Modbus.c(892): warning:  #188-D: enumerated type mixed with another type
+  	 modH->i8lastError = 0;
+..\MODBUS-LIB\Src\Modbus.c(1070): warning:  #188-D: enumerated type mixed with another type
+  		 modH->i8lastError = error;
+..\MODBUS-LIB\Src\Modbus.c(1156): warning:  #188-D: enumerated type mixed with another type
+  	modH->i8lastError = 0;
+..\MODBUS-LIB\Src\Modbus.c(1350): warning:  #188-D: enumerated type mixed with another type
+        modH->i8lastError = 0;
+..\MODBUS-LIB\Src\Modbus.c(1391): warning:  #188-D: enumerated type mixed with another type
+           modH->i8lastError = u8exception;
+..\MODBUS-LIB\Src\Modbus.c(1396): warning:  #188-D: enumerated type mixed with another type
+  	  modH->i8lastError = u8exception;
+..\MODBUS-LIB\Src\Modbus.c: 10 warnings, 0 errors
+compiling stm32f1xx_hal_tim.c...
+compiling croutine.c...
+compiling list.c...
+compiling event_groups.c...
+compiling queue.c...
+compiling stream_buffer.c...
+compiling timers.c...
+compiling heap_4.c...
+compiling tasks.c...
+compiling stm32f1xx_hal_rcc_ex.c...
+compiling stm32f1xx_hal_gpio.c...
+compiling port.c...
+compiling cmsis_os2.c...
+compiling stm32f1xx_hal_pwr.c...
+compiling stm32f1xx_hal_cortex.c...
+compiling stm32f1xx_hal_dma.c...
+compiling stm32f1xx_hal_exti.c...
+compiling stm32f1xx_hal_flash.c...
+compiling stm32f1xx_hal_flash_ex.c...
+compiling system_stm32f1xx.c...
+compiling stm32f1xx_hal_uart.c...
+linking...
+Program Size: Code=25628 RO-data=648 RW-data=176 ZI-data=8568  
+FromELF: creating hex file...
+"ModbusBluePill\ModbusBluePill.axf" - 0 Error(s), 27 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.0.1.pack
+                ARM.CMSIS.5.0.1
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.0.1
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F1xx_DFP.2.2.0.pack
+                Keil.STM32F1xx_DFP.2.2.0
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_ModbusBluePill
+  D:\Ruanjian\keil\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include
+  D:\Ruanjian\keil\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.0.1
+Build Time Elapsed:  00:00:04
+</pre>
+</body>
+</html>
