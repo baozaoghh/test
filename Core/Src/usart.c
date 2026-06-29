@@ -45,7 +45,7 @@ void MX_USART1_UART_Init(void)
   }
 
 }
-
+//xiugai shixia 
 void HAL_UART_MspInit(UART_HandleTypeDef* uartHandle)
 {
 
